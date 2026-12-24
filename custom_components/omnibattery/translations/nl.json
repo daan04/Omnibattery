@@ -631,25 +631,25 @@
         }
       },
       "hourly_balance": {
-        "title": "Uurlijks Netsaldo",
-        "description": "Uurlijkse netsaldo-regeling inschakelen? Deze functie registreert netimport/-export per uur en past het batterij-instelpunt automatisch aan om een doel-energiebalans te bereiken.\n\n⚠️ **Deze functie is alleen nuttig in Spanje**, onder de regeling voor uurlijkse compensatie van overschotten (Koninklijk Besluit 244/2019), waarbij netoverschot per uur wordt verrekend. In markten met terugleververgoeding (feed-in) of jaarlijkse saldering biedt het geen voordeel en kan het leiden tot gemiste teruglever-inkomsten en onnodige batterijcycli.\n\nGedetecteerd Home Assistant-land: **{country}**.",
+        "title": "Uurlijkse Netbalans",
+        "description": "Uurlijkse netbalans-regeling inschakelen? Deze functie registreert netimport/-export per uur en past het batterij-instelpunt automatisch aan om een doel-energiebalans te bereiken.\n\n⚠️ **Deze functie is alleen nuttig in Spanje**, onder de regeling voor uurlijkse compensatie van overschotten (Koninklijk Besluit 244/2019), waarbij netoverschot per uur wordt verrekend. In markten met terugleververgoeding (feed-in) of jaarlijkse saldering biedt het geen voordeel en kan het leiden tot gemiste teruglever-inkomsten en onnodige batterijcycli.\n\nGedetecteerd Home Assistant-land: **{country}**.",
         "data": {
-          "configure_hourly_balance": "Uurlijks nettosaldo configureren"
+          "configure_hourly_balance": "Uurlijkse netbalans configureren"
         }
       },
       "hourly_balance_config": {
-        "title": "Configuratie Uurlijks Saldo",
+        "title": "Configuratie uurlijkse Netbalans",
         "description": "Configureer de doel-energiebalans en regelparameters. Het systeem zal het batterijvermogen aanpassen om elk uur de doel-Wh-balans te bereiken.",
         "data": {
-          "hourly_balance_target_net_wh": "Doel netto-saldo (kWh)",
+          "hourly_balance_target_net_wh": "Doel netbalans (kWh)",
           "hourly_balance_max_offset_w": "Maximale verschuiving (W)",
-          "hourly_balance_deadband_wh": "Tolerantie nettosaldo (kWh)",
+          "hourly_balance_deadband_wh": "Tolerantie netbalans (kWh)",
           "hourly_balance_hysteresis_w": "Hysterese van de verschuiving (W)"
         },
         "data_description": {
-          "hourly_balance_target_net_wh": "Doel netto-energiebalans per uur. 0 = netto nul (standaard). Positief = import toestaan, negatief = export-doel.",
+          "hourly_balance_target_net_wh": "Doel uurlijkse netbalans. 0 = netto nul (standaard). Positief = import toestaan, negatief = export-doel.",
           "hourly_balance_max_offset_w": "Maximale vermogensverschuiving van de regelaar. Het schuifregelaarmaximum is de gecombineerde ontlaadvermogens van alle batterijen.",
-          "hourly_balance_deadband_wh": "Tolerantieband rondom het doel. Geen correctie als het nettosaldo binnen ±N kWh van het doel valt. 0 = exacte correctie.",
+          "hourly_balance_deadband_wh": "Tolerantieband rondom het doel. Geen correctie als het saldo binnen ±N kWh van het doel valt. 0 = exacte correctie.",
           "hourly_balance_hysteresis_w": "Minimale verandering in de verschuiving vereist voordat een nieuwe correctie wordt toegepast. Voorkomt micro-aanpassingen elke cyclus. 0 = altijd toepassen. Standaard: 15 W."
         }
       },
@@ -669,7 +669,7 @@
           "name": "Beschrijvende naam om deze batterij te identificeren",
           "host": "Nieuw IP-adres van de batterij op het lokale netwerk. Laat leeg als je een seriële poort gebruikt.",
           "port": "Modbus-poort (gewoonlijk 502)",
-          "battery_version": "Selecteer uw batterijmodelversie",
+          "battery_version": "Selecteer uw batterijmodel",
           "slave_id": "Modbus slave-/unit-id (standaard 1). Wijzig dit alleen wanneer een Modbus-proxy meerdere batterijen op één IP:poort koppelt met verschillende slave-id's.",
           "serial_port": "Pad van de USB-RS485-adapter, bijv. /dev/ttyUSB0 of COM3. Vul dit in plaats van het IP-adres in om Modbus RTU via serieel te gebruiken; laat leeg voor TCP.",
           "rs485_gateway": "Vink aan wanneer de Modbus TCP-verbinding op een RS485-gateway uitkomt (Elfin EW11, USB-RS485-brug ...) in plaats van op de TCP-poort van de batterij zelf. De wachttijd tussen berichten bestaat alleen in de TCP-server van de batterij; verlagen naar 30 ms maakt het uitlezen van een Venus Ev3/A/D ongeveer drie keer sneller. De wachttijd geldt per batterij: delen meerdere batterijen één gateway, dan draagt de bus evenveel keer zoveel verkeer — vink het weer uit als uitlezingen mislukken of verlopen. Laat uit als je rechtstreeks verbindt met het IP-adres van de batterij."
@@ -1588,25 +1588,25 @@
         }
       },
       "hourly_balance": {
-        "title": "Uurlijks Netsaldo",
+        "title": "Uurlijkse Netbalans",
         "description": "Uurlijkse netsaldo-regeling inschakelen? Deze functie registreert netimport/-export per uur en past het batterij-instelpunt automatisch aan om een doel-energiebalans te bereiken.\n\n⚠️ **Deze functie is alleen nuttig in Spanje**, onder de regeling voor uurlijkse compensatie van overschotten (Koninklijk Besluit 244/2019), waarbij netoverschot per uur wordt verrekend. In markten met terugleververgoeding (feed-in) of jaarlijkse saldering biedt het geen voordeel en kan het leiden tot gemiste teruglever-inkomsten en onnodige batterijcycli.\n\nGedetecteerd Home Assistant-land: **{country}**.",
         "data": {
-          "configure_hourly_balance": "Uurlijks nettosaldo configureren"
+          "configure_hourly_balance": "Uurlijkse netbalans configureren"
         }
       },
       "hourly_balance_config": {
-        "title": "Configuratie Uurlijks Saldo",
+        "title": "Configuratie uurlijkse Netbalans",
         "description": "Configureer de doel-energiebalans en regelparameters. Het systeem zal het batterijvermogen aanpassen om elk uur de doel-Wh-balans te bereiken.",
         "data": {
-          "hourly_balance_target_net_wh": "Doel netto-saldo (kWh)",
+          "hourly_balance_target_net_wh": "Doel uurlijkse Netbalans (kWh)",
           "hourly_balance_max_offset_w": "Maximale verschuiving (W)",
-          "hourly_balance_deadband_wh": "Tolerantie nettosaldo (kWh)",
+          "hourly_balance_deadband_wh": "Tolerantie Netbalans (kWh)",
           "hourly_balance_hysteresis_w": "Hysterese van de verschuiving (W)"
         },
         "data_description": {
-          "hourly_balance_target_net_wh": "Doel netto-energiebalans per uur. 0 = netto nul (standaard). Positief = import toestaan, negatief = export-doel.",
+          "hourly_balance_target_net_wh": "Doel Netbalans per uur. 0 = netto nul (standaard). Positief = import toestaan, negatief = export-doel.",
           "hourly_balance_max_offset_w": "Maximale vermogensverschuiving van de regelaar. Het schuifregelaarmaximum is de gecombineerde ontlaadvermogens van alle batterijen.",
-          "hourly_balance_deadband_wh": "Tolerantieband rondom het doel. Geen correctie als het nettosaldo binnen ±N kWh van het doel valt. 0 = exacte correctie.",
+          "hourly_balance_deadband_wh": "Tolerantieband rondom het doel. Geen correctie als het saldo binnen ±N kWh van het doel valt. 0 = exacte correctie.",
           "hourly_balance_hysteresis_w": "Minimale verandering in de verschuiving vereist voordat een nieuwe correctie wordt toegepast. Voorkomt micro-aanpassingen elke cyclus. 0 = altijd toepassen. Standaard: 15 W."
         }
       },
@@ -1955,7 +1955,7 @@
         "name": "Tijdslot {slot_number}"
       },
       "hourly_balance": {
-        "name": "Nettosaldo"
+        "name": "Uurlijkse Netbalans"
       },
       "weekly_full_charge_enabled": {
         "name": "Wekelijkse volledige lading"
@@ -2909,7 +2909,7 @@
         "name": "Balans - Delta Gemiddelde (4 metingen)"
       },
       "balance_neto": {
-        "name": "Nettosaldo",
+        "name": "Netbalans",
         "state": {
           "idle": "Inactief",
           "out_of_slot": "Buiten tijdslot",
